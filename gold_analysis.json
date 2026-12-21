@@ -1,0 +1,71 @@
+{
+  "feed_type": "EXTERNAL MARKET DATA \u2014 TWELVE DATA",
+  "symbol": "XAU/USD",
+  "broker_mt5_connected": false,
+  "trading_enabled": false,
+  "automatic_order_execution": false,
+  "experimental": true,
+  "generated_at_utc": "2026-12-21T19:29:55.884430+00:00",
+  "timeframes": {
+    "M5": {
+      "timeframe": "M5",
+      "signal": "SELL",
+      "signal_reason": "Bearish EMA alignment and RSI filter passed.",
+      "latest_time_utc": "2026-12-21T19:20:00+00:00",
+      "candle_end_time_utc": "2026-12-21T19:25:00+00:00",
+      "age_minutes": 4.93,
+      "candles_used": 99,
+      "close": 3618.46711,
+      "ema20": 3620.6487474760575,
+      "ema50": 3623.3037176331227,
+      "rsi14": 42.83005620428863,
+      "atr14": 2.612408496835721,
+      "ema_separation_atr": 1.0163,
+      "status": "FRESH"
+    },
+    "M15": {
+      "timeframe": "M15",
+      "signal": "SELL",
+      "signal_reason": "Bearish EMA alignment and RSI filter passed.",
+      "latest_time_utc": "2026-12-21T19:00:00+00:00",
+      "candle_end_time_utc": "2026-12-21T19:15:00+00:00",
+      "age_minutes": 14.94,
+      "candles_used": 99,
+      "close": 3620.54695,
+      "ema20": 3624.714906170757,
+      "ema50": 3633.940752079081,
+      "rsi14": 42.51190565063737,
+      "atr14": 6.003880312213715,
+      "ema_separation_atr": 1.5366,
+      "status": "FRESH"
+    },
+    "H1": {
+      "timeframe": "H1",
+      "signal": "WAIT",
+      "signal_reason": "Trend and RSI conditions do not fully agree.",
+      "latest_time_utc": "2026-12-21T18:00:00+00:00",
+      "candle_end_time_utc": "2026-12-21T19:00:00+00:00",
+      "age_minutes": 29.94,
+      "candles_used": 99,
+      "close": 3619.66484,
+      "ema20": 3640.2155917004043,
+      "ema50": 3649.268699852831,
+      "rsi14": 30.94152575411971,
+      "atr14": 10.275723036503692,
+      "ema_separation_atr": 0.881,
+      "status": "FRESH"
+    }
+  },
+  "timeframe_status": {
+    "M5": "FRESH",
+    "M15": "FRESH",
+    "H1": "FRESH"
+  },
+  "errors": {},
+  "multi_timeframe": {
+    "signal": "WAIT",
+    "status": "NOT_CONFIRMED",
+    "reason": "At least one timeframe returned WAIT; full confirmation is incomplete.",
+    "confirmed_timeframes": []
+  }
+}
