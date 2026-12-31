@@ -5,7 +5,7 @@
   "trading_enabled": false,
   "automatic_order_execution": false,
   "experimental": true,
-  "generated_at_utc": "2026-12-31T21:00:31.704339+00:00",
+  "generated_at_utc": "2026-12-31T21:15:27.506233+00:00",
   "timeframes": {
     "M5": {
       "timeframe": "M5",
@@ -15,35 +15,44 @@
     },
     "M15": {
       "timeframe": "M15",
-      "signal": "WAIT",
-      "signal_reason": "Trend and RSI conditions do not fully agree.",
-      "latest_time_utc": "2026-12-31T20:45:00+00:00",
-      "candle_end_time_utc": "2026-12-31T21:00:00+00:00",
-      "age_minutes": 1.03,
+      "signal": "BUY",
+      "signal_reason": "Bullish EMA alignment and RSI filter passed.",
+      "latest_time_utc": "2026-12-31T21:00:00+00:00",
+      "candle_end_time_utc": "2026-12-31T21:15:00+00:00",
+      "age_minutes": 0.79,
       "candles_used": 100,
-      "close": 3570.13369,
-      "ema20": 3575.483189671158,
-      "ema50": 3569.961574038146,
-      "rsi14": 44.91850561841263,
-      "atr14": 6.087371478172865,
-      "ema_separation_atr": 0.9071,
+      "close": 3575.94844,
+      "ema20": 3575.6291716801716,
+      "ema50": 3570.392545224906,
+      "rsi14": 51.4616403032471,
+      "atr14": 6.088083585855171,
+      "ema_separation_atr": 0.8601,
       "status": "FRESH"
     },
     "H1": {
       "timeframe": "H1",
-      "signal": "WAIT",
-      "signal_reason": "Analysis failed; confirmation unavailable.",
-      "status": "ERROR"
+      "signal": "BUY",
+      "signal_reason": "Bullish EMA alignment and RSI filter passed.",
+      "latest_time_utc": "2026-12-31T20:00:00+00:00",
+      "candle_end_time_utc": "2026-12-31T21:00:00+00:00",
+      "age_minutes": 15.94,
+      "candles_used": 99,
+      "close": 3571.30929,
+      "ema20": 3564.709899844987,
+      "ema50": 3562.2508136284337,
+      "rsi14": 55.12594009271435,
+      "atr14": 14.821846725539409,
+      "ema_separation_atr": 0.1659,
+      "status": "FRESH"
     }
   },
   "timeframe_status": {
     "M5": "ERROR",
     "M15": "FRESH",
-    "H1": "ERROR"
+    "H1": "FRESH"
   },
   "errors": {
-    "M5": "HTTPSConnectionPool(host='api.twelvedata.com', port=443): Read timed out. (read timeout=30)",
-    "H1": "HTTPSConnectionPool(host='api.twelvedata.com', port=443): Read timed out. (read timeout=30)"
+    "M5": "Candle history contains a timestamp gap."
   },
   "multi_timeframe": {
     "signal": "WAIT",
