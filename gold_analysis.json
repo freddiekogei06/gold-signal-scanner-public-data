@@ -5,7 +5,7 @@
   "trading_enabled": false,
   "automatic_order_execution": false,
   "experimental": true,
-  "generated_at_utc": "2026-12-31T22:00:36.401594+00:00",
+  "generated_at_utc": "2026-12-31T22:15:25.220690+00:00",
   "timeframes": {
     "M5": {
       "timeframe": "M5",
@@ -17,33 +17,42 @@
       "timeframe": "M15",
       "signal": "BUY",
       "signal_reason": "Bullish EMA alignment and RSI filter passed.",
-      "latest_time_utc": "2026-12-31T21:45:00+00:00",
-      "candle_end_time_utc": "2026-12-31T22:00:00+00:00",
-      "age_minutes": 0.61,
+      "latest_time_utc": "2026-12-31T22:00:00+00:00",
+      "candle_end_time_utc": "2026-12-31T22:15:00+00:00",
+      "age_minutes": 0.7,
       "candles_used": 100,
-      "close": 3577.0374,
-      "ema20": 3575.862160221244,
-      "ema50": 3571.0033858053825,
-      "rsi14": 52.752668864760594,
-      "atr14": 5.487737939334004,
-      "ema_separation_atr": 0.8854,
+      "close": 3575.95147,
+      "ema20": 3575.844788213394,
+      "ema50": 3571.190749110359,
+      "rsi14": 51.23915715561194,
+      "atr14": 5.167068182381282,
+      "ema_separation_atr": 0.9007,
       "status": "FRESH"
     },
     "H1": {
       "timeframe": "H1",
-      "signal": "WAIT",
-      "signal_reason": "Analysis failed; confirmation unavailable.",
-      "status": "ERROR"
+      "signal": "BUY",
+      "signal_reason": "Bullish EMA alignment and RSI filter passed.",
+      "latest_time_utc": "2026-12-31T21:00:00+00:00",
+      "candle_end_time_utc": "2026-12-31T22:00:00+00:00",
+      "age_minutes": 15.71,
+      "candles_used": 99,
+      "close": 3576.73695,
+      "ema20": 3565.855274206409,
+      "ema50": 3562.7963123042387,
+      "rsi14": 57.70506378419,
+      "atr14": 14.460931717170912,
+      "ema_separation_atr": 0.2115,
+      "status": "FRESH"
     }
   },
   "timeframe_status": {
     "M5": "ERROR",
     "M15": "FRESH",
-    "H1": "ERROR"
+    "H1": "FRESH"
   },
   "errors": {
-    "M5": "Candle history contains a timestamp gap.",
-    "H1": "HTTPSConnectionPool(host='api.twelvedata.com', port=443): Read timed out. (read timeout=30)"
+    "M5": "Candle history contains a timestamp gap."
   },
   "multi_timeframe": {
     "signal": "WAIT",
