@@ -5,28 +5,38 @@
   "trading_enabled": false,
   "automatic_order_execution": false,
   "experimental": true,
-  "generated_at_utc": "2027-01-01T05:15:25.085125+00:00",
+  "generated_at_utc": "2027-01-01T05:30:28.218364+00:00",
   "timeframes": {
     "M5": {
       "timeframe": "M5",
       "signal": "WAIT",
-      "signal_reason": "Analysis failed; confirmation unavailable.",
-      "status": "ERROR"
+      "signal_reason": "EMA separation is too small relative to ATR.",
+      "latest_time_utc": "2027-01-01T05:25:00+00:00",
+      "candle_end_time_utc": "2027-01-01T05:30:00+00:00",
+      "age_minutes": 0.47,
+      "candles_used": 100,
+      "close": 3575.96992,
+      "ema20": 3575.9405491621487,
+      "ema50": 3575.9487357937433,
+      "rsi14": 51.30866762889211,
+      "atr14": 0.2399134736930774,
+      "ema_separation_atr": 0.0341,
+      "status": "FRESH"
     },
     "M15": {
       "timeframe": "M15",
-      "signal": "WAIT",
-      "signal_reason": "Trend and RSI conditions do not fully agree.",
-      "latest_time_utc": "2027-01-01T05:00:00+00:00",
-      "candle_end_time_utc": "2027-01-01T05:15:00+00:00",
-      "age_minutes": 0.42,
+      "signal": "BUY",
+      "signal_reason": "Bullish EMA alignment and RSI filter passed.",
+      "latest_time_utc": "2027-01-01T05:15:00+00:00",
+      "candle_end_time_utc": "2027-01-01T05:30:00+00:00",
+      "age_minutes": 0.47,
       "candles_used": 100,
-      "close": 3575.86923,
-      "ema20": 3575.9200299647605,
-      "ema50": 3575.080819252041,
-      "rsi14": 50.39113443437051,
-      "atr14": 1.0104290952724848,
-      "ema_separation_atr": 0.8305,
+      "close": 3575.96992,
+      "ema20": 3575.9248287321043,
+      "ema50": 3575.1349321914317,
+      "rsi14": 51.58688351431511,
+      "atr14": 0.9529471187090887,
+      "ema_separation_atr": 0.8289,
       "status": "FRESH"
     },
     "H1": {
@@ -35,7 +45,7 @@
       "signal_reason": "Bullish EMA alignment and RSI filter passed.",
       "latest_time_utc": "2027-01-01T04:00:00+00:00",
       "candle_end_time_utc": "2027-01-01T05:00:00+00:00",
-      "age_minutes": 15.42,
+      "age_minutes": 30.47,
       "candles_used": 99,
       "close": 3575.92205,
       "ema20": 3570.9102006721546,
@@ -47,17 +57,15 @@
     }
   },
   "timeframe_status": {
-    "M5": "ERROR",
+    "M5": "FRESH",
     "M15": "FRESH",
     "H1": "FRESH"
   },
-  "errors": {
-    "M5": "Candle history contains a timestamp gap."
-  },
+  "errors": {},
   "multi_timeframe": {
     "signal": "WAIT",
-    "status": "INCOMPLETE",
-    "reason": "M5 data is not fresh.",
+    "status": "NOT_CONFIRMED",
+    "reason": "At least one timeframe returned WAIT; full confirmation is incomplete.",
     "confirmed_timeframes": []
   }
 }
